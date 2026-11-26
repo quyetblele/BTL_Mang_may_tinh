@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+temp/
+tmp/
+
+# Generated results (keep directory structure)
+results/raw/*
+results/csv/*
+results/plots/*
+!results/raw/.gitkeep
+!results/csv/.gitkeep
+!results/plots/.gitkeep
+
+# Large simulation outputs
+*.pcap
+*.pcapng
+*.trace
+*.tr
